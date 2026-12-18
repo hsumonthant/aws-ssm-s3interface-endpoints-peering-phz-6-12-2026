@@ -1,0 +1,6 @@
+owner               = "hmt"
+aws_region_singapore = "ap-southeast-1"
+aws_region_tokyo     = "ap-northeast-1"
+aws_region_ireland   = "eu-west-1"
+instance_type        = "t3.micro"
+docker_image         = "nicholasjackson/fake-service:v0.23.1"

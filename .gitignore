@@ -1,0 +1,38 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Packer variable files
+*.pkrvars.json
+
+# Credentials and private keys
+credentials
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+
+# SSH
+.ssh/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Terraform plan files
+tfplan
+tfplan.*
+*.tfplan
+*.plan
+*.tf.backup
